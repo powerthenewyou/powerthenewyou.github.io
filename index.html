@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power the New You</title>
+<meta name="description" content="Coloring books, keepsake journals, and wellness logs for grown-ups, by Violet Rose. Every book is available on Amazon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Soft & calm: ivory ground, sage field, charcoal ink; Cormorant Garamond titles, Jost text */
+:root{color-scheme:light dark;--bg:light-dark(#f7f4ee,#1d211c);--card:light-dark(#fffdf9,#262b25);--sage:light-dark(#dfe5d8,#2c3429);--deep:light-dark(#4f5e4a,#a9b99f);--ink:light-dark(#2b2c29,#ece9e1);--soft:light-dark(#62655e,#b9bab2);--line:light-dark(#e4dfd4,#353b33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.08;margin:0}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:.5em;min-height:46px;padding:0 26px;border-radius:999px;background:var(--deep);color:var(--bg);text-decoration:none;font-weight:500;letter-spacing:.01em;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(40,50,35,.55)}
+.btn.ghost{background:transparent;color:var(--deep);box-shadow:inset 0 0 0 1px var(--deep)}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.logo{font-family:"Cormorant Garamond",Georgia,serif;font-size:25px;font-weight:600;text-decoration:none;letter-spacing:.01em;white-space:nowrap}
+nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;color:var(--soft);font-size:15px}
+nav ul a:hover{color:var(--ink)}
+@media(max-width:760px){nav ul{display:none}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Power the New You</a>
+    <ul>
+      <li><a href="#coloring">Coloring books</a></li>
+      <li><a href="#journals">Journals</a></li>
+      <li><a href="#wellness">Wellness logs</a></li>
+    </ul>
+    <a class="btn" href="#coloring">Shop the books</a>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--sage)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:40px;min-height:min(78vh,640px);padding-block:56px}
+.hero h1{font-size:clamp(42px,6vw,72px);letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--deep)}
+.hero p{font-size:18px;color:var(--soft);max-width:30em;margin:22px 0 32px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.stack{position:relative;height:clamp(300px,42vw,470px)}
+.stack img{position:absolute;width:36%;border-radius:4px;box-shadow:0 24px 40px -18px rgba(30,40,28,.5);transition:transform .5s}
+.stack img:nth-child(1){left:0;top:16%;transform:rotate(-7deg)}
+.stack img:nth-child(2){left:31%;top:4%;z-index:2;width:38%}
+.stack img:nth-child(3){right:0;top:16%;transform:rotate(6deg)}
+.stack:hover img:nth-child(1){transform:rotate(-10deg) translateX(-10px)}
+.stack:hover img:nth-child(3){transform:rotate(9deg) translateX(10px)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;min-height:0;padding-block:44px 32px}.stack{height:76vw}}
+</style>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Slow down, color, <em>remember</em>, and care for yourself.</h1>
+      <p>Coloring books, keepsake journals, and wellness logs for grown-ups, made by Violet Rose. Every book is available on Amazon.</p>
+      <div class="acts">
+        <a class="btn" href="#coloring">Browse the collection</a>
+        <a class="btn ghost" href="#gift">Find a gift</a>
+      </div>
+    </div>
+    <div class="stack" aria-hidden="true">
+      <img src="https://images-na.ssl-images-amazon.com/images/P/B0F6TZHNHL.01._SCLZZZZZZZ_.jpg" alt="">
+      <img src="https://images-na.ssl-images-amazon.com/images/P/B0HL5JYT4S.01._SCLZZZZZZZ_.jpg" alt="">
+      <img src="https://images-na.ssl-images-amazon.com/images/P/B0F5Q4HLSH.01._SCLZZZZZZZ_.jpg" alt="">
+    </div>
+  </div>
+</header>
+
+<style>
+.ways{border-bottom:1px solid var(--line)}
+.ways .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;padding-block:52px}
+.ways h3{font-size:28px;margin-bottom:6px}
+.ways p{margin:0;color:var(--soft)}
+.ways svg{width:34px;height:34px;stroke:var(--deep);fill:none;stroke-width:1.4;margin-bottom:12px}
+@media(max-width:760px){.ways .wrap{grid-template-columns:1fr;gap:26px}}
+</style>
+<section class="ways">
+  <div class="wrap">
+    <div>
+      <svg viewBox="0 0 32 32"><path d="M6 26c3-1 5-3 6-6l10-12 3 3-12 10c-3 1-5 3-6 6z"/><path d="M19 9l4 4"/></svg>
+      <h3>Color to unwind</h3>
+      <p>Bold, easy pages and detailed designs for a quiet hour with your pencils.</p>
+    </div>
+    <div>
+      <svg viewBox="0 0 32 32"><path d="M7 5h16a2 2 0 0 1 2 2v20H9a2 2 0 0 1-2-2z"/><path d="M7 23a2 2 0 0 1 2-2h16"/><path d="M12 10h8M12 14h6"/></svg>
+      <h3>Keep what matters</h3>
+      <p>Guided journals that hold on to stories, dreams, and the people you love.</p>
+    </div>
+    <div>
+      <svg viewBox="0 0 32 32"><path d="M16 27s-10-6-10-13a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 7-10 13-10 13z"/></svg>
+      <h3>Care for yourself</h3>
+      <p>Simple logs that make it easier to stay on top of your health, day by day.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.shelf{padding-block:76px}
+.shelf+.shelf{padding-top:0}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:34px}
+.head h2{font-size:clamp(34px,4vw,48px)}
+.head p{margin:0;color:var(--soft);max-width:30em}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.book{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.book:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(30,40,28,.45)}
+.cover{aspect-ratio:4/5;display:grid;place-items:center;padding:26px;background:var(--sage)}
+.cover img{max-width:100%;max-height:100%;border-radius:3px;box-shadow:0 14px 24px -12px rgba(30,40,28,.5)}
+.info{display:flex;flex-direction:column;gap:6px;padding:20px 20px 22px;flex:1}
+.info h3{font-size:24px}
+.info p{margin:0 0 12px;color:var(--soft);font-size:15px}
+.info a{margin-top:auto;align-self:flex-start;color:var(--deep);font-weight:500;font-size:15px;text-decoration:none;border-bottom:1px solid currentColor;padding-block:6px 2px}
+.info a:hover{opacity:.75}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+@media(max-width:420px){.cover{padding:16px}.info{padding:16px}.info h3{font-size:21px}}
+</style>
+<main>
+  <section class="shelf wrap" id="coloring">
+    <div class="head">
+      <h2>Coloring books for grown-ups</h2>
+      <p>From big, bold summer scenes to delicate florals and mandalas.</p>
+    </div>
+    <div class="grid" data-set="coloring"></div>
+  </section>
+
+  <section class="shelf wrap" id="journals">
+    <div class="head">
+      <h2>Keepsake and self-care journals</h2>
+      <p>Prompts that help you look inward, look back, and play with color.</p>
+    </div>
+    <div class="grid" data-set="journals"></div>
+  </section>
+
+<style>
+.gift{background:var(--deep);color:var(--bg);margin-block:20px 76px}
+.gift .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:center;padding-block:64px}
+.gift img{width:min(320px,100%);justify-self:center;border-radius:4px;box-shadow:0 30px 50px -20px rgba(0,0,0,.55);transform:rotate(-3deg)}
+.gift h2{font-size:clamp(36px,4.4vw,54px)}
+.gift p{font-size:18px;opacity:.88;max-width:32em;margin:18px 0 30px}
+.gift .btn{background:var(--bg);color:var(--deep)}
+@media(max-width:760px){.gift .wrap{grid-template-columns:1fr;gap:34px;padding-block:52px}}
+</style>
+  <section class="gift" id="gift">
+    <div class="wrap">
+      <img src="https://images-na.ssl-images-amazon.com/images/P/B0HL5JYT4S.01._SCLZZZZZZZ_.jpg" alt="Cover of Grandpa, Your Story Lives On">
+      <div>
+        <h2>A gift that keeps Grandpa's stories alive</h2>
+        <p><i>Grandpa, Your Story Lives On</i> is a keepsake journal of memories, wisdom, and love. He fills in the pages; the family keeps them for generations.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B0HL5JYT4S">Shop on Amazon</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="shelf wrap" id="wellness">
+    <div class="head">
+      <h2>Health and wellness logs</h2>
+      <p>Clear, simple pages to track what your care team needs to know.</p>
+    </div>
+    <div class="grid" data-set="wellness"></div>
+  </section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding-block:44px;color:var(--soft);font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+footer .logo{color:var(--ink);font-size:22px}
+footer nav{all:unset;display:flex;flex-wrap:wrap;gap:22px}
+footer nav a{text-decoration:none}
+footer nav a:hover{color:var(--ink)}
+</style>
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top">Power the New You</a>
+    <nav>
+      <a href="#coloring">Coloring books</a>
+      <a href="#journals">Journals</a>
+      <a href="#wellness">Wellness logs</a>
+      <a href="https://www.pinterest.com/powerthenewyou/">Pinterest</a>
+    </nav>
+    <span>© 2026 Power the New You · Books by Violet Rose</span>
+  </div>
+</footer>
+
+<script>
+{
+  const books = {
+    coloring: [
+      ["luna", "B0G8HHJ2HB", "Luna & Elias", "A cozy love story to color"],
+      ["floral", "B0F6TZHNHL", "Floral Coloring Book", "52 flowers through the seasons"],
+      ["beach", "B0F6LZT7FJ", "Beach Vacation", "Bold and easy summer scenes"],
+      ["mandala", "B0DPXDVKJD", "Mandala: Totem from the Stars", "Animal and cosmic designs"]
+    ],
+    journals: [
+      ["grandpa", "B0HL5JYT4S", "Grandpa, Your Story Lives On", "A keepsake journal for his memories"],
+      ["dream", "B0F5Q4HLSH", "Dream Journal", "Guided prompts for lucid dreamers"],
+      ["mood", "B0HK2DMKFP", "Mood Tracker Journal", "A daily check-in for mind and body"],
+      ["swatch", "B0DTJ8X66X", "Colored Pencil Swatch Journal", "Test, blend, and organize your colors"]
+    ],
+    wellness: [
+      ["medication", "B0HL57LKB4", "Medication Log Book", "Track medications, doses, and progress"],
+      ["seizure", "B0F26TJJQZ", "My Seizure Tracking Journal", "Log episodes, symptoms, and notes"],
+      ["wellbeing", "B0HFFBT9FB", "My Well-Being, My Power", "A 90-day diabetes self-care journal"],
+      ["bienestar", "B0HCL4JKDB", "Mi bienestar, mi poder", "Diario de 90 días para la diabetes", "Comprar en Amazon"]
+    ]
+  };
+  const esc = s => s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  for (const el of document.querySelectorAll("[data-set]")) {
+    el.innerHTML = books[el.dataset.set].map(([img, asin, title, line, cta = "Shop on Amazon"]) => `
+      <article class="book">
+        <a class="cover" href="https://www.amazon.com/dp/${asin}" aria-label="${esc(title)} on Amazon">
+          <img src="https://images-na.ssl-images-amazon.com/images/P/${asin}.01._SCLZZZZZZZ_.jpg" alt="Cover of ${esc(title)}">
+        </a>
+        <div class="info">
+          <h3>${esc(title)}</h3>
+          <p>${esc(line)}</p>
+          <a href="https://www.amazon.com/dp/${asin}">${cta} →</a>
+        </div>
+      </article>`).join("");
+  }
+}
+</script>
+</body>
+</html>
