@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Printable Mood Tracker | Daily Check-In Page | Power the New You</title>
-<meta name="description" content="Download a free printable mood tracker: a daily check-in page and a weekly reflection page from the Mood Tracker & Mental Health Journal by Violet Rose.">
+<title>Free Printable Mood Tracker & Journal Prompts for Self-Care | Power the New You</title>
+<meta name="description" content="Print a free mood tracker with six self-care journal prompts. It includes a daily check-in and a weekly reflection. No sign-up needed.">
 <link rel="canonical" href="https://www.powerthenewyou.com/free-mood-tracker/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,7 +13,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#f7f4ee,#1d211c);--card:light-dark(#fffdf9,#262b25);--sage:light-dark(#dfe5d8,#2c3429);--deep:light-dark(#4f5e4a,#a9b99f);--ink:light-dark(#2b2c29,#ece9e1);--soft:light-dark(#62655e,#b9bab2);--line:light-dark(#e4dfd4,#353b33)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.08;margin:0}
+h1,h2,h3{text-wrap:balance;font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.08;margin:0}
 a{color:inherit}
 .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
 .btn{display:inline-flex;align-items:center;gap:.5em;min-height:46px;padding:0 26px;border-radius:999px;background:var(--deep);color:var(--bg);text-decoration:none;font-weight:500;white-space:nowrap;transition:transform .25s,box-shadow .25s}
@@ -41,10 +41,15 @@ h2{font-size:clamp(32px,4vw,44px);margin-bottom:24px}
 .book p,.book li{opacity:.9;font-size:17px}
 .book ul{padding-left:1.2em;margin:0 0 28px}
 .book .btn{background:var(--bg);color:var(--deep)}
+.prompts{padding-bottom:0}
+.prompts .lead{color:var(--soft);font-size:18px;max-width:36em;margin:-10px 0 28px}
+.prompts ol{list-style:none;counter-reset:q;margin:0 0 30px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.prompts li{counter-increment:q;display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;font:500 24px/1.2 "Cormorant Garamond",Georgia,serif}
+.prompts li::before{content:counter(q);flex:none;width:42px;height:42px;border-radius:50%;background:var(--deep);color:var(--bg);font:500 18px/42px Jost,system-ui,sans-serif;text-align:center}
 .care{font-size:14.5px;color:var(--soft);border-top:1px solid var(--line);padding-block:30px}
 footer{border-top:1px solid var(--line);padding-block:36px;color:var(--soft);font-size:14.5px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
-@media(max-width:820px){nav .btn{padding:0 16px;min-height:40px;font-size:15px}.hero .wrap,.book .wrap{grid-template-columns:1fr;gap:34px}.cols{grid-template-columns:1fr}}
+@media(max-width:820px){nav .btn{padding:0 16px;min-height:40px;font-size:15px}.hero .wrap,.book .wrap{grid-template-columns:1fr;gap:34px}.cols,.prompts ol{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 @media(max-width:480px){nav>.wrap{gap:10px}nav>.wrap .logo{font-size:20px}nav>.wrap>.btn{padding:0 13px;min-height:42px;font-size:14px}}
 @media(max-width:374px){nav>.wrap .logo{font-size:17px}nav>.wrap>.btn{padding:0 10px;font-size:13px}}
@@ -61,14 +66,31 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 <header class="hero">
   <div class="wrap">
     <div>
-      <h1>Free printable mood tracker</h1>
-      <p>Some days it is hard to say why you feel the way you do. This free daily check-in helps you name your mood, notice what influenced it, and remember what helped. Print it as many times as you like.</p>
+      <h1>Free printable mood tracker and journal prompts</h1>
+      <p>Some days it is hard to say why you feel the way you do. This free daily check-in and six simple journal prompts help you name your mood, notice what influenced it, and remember what helped. Print them as many times as you like.</p>
       <a class="btn" href="free-mood-tracker-printable.pdf" download>Download the free printable (PDF)</a>
       <p class="note">3 pages, letter size. No sign-up needed.</p>
     </div>
     <img class="sheet" src="mood-tracker-printable-preview.jpg" alt="Preview of the free printable Daily Check-In mood tracker page" width="765" height="990">
   </div>
 </header>
+
+<section class="prompts" id="journal-prompts">
+  <div class="wrap">
+    <h2>6 journal prompts for <span style="white-space:nowrap">self-care</span></h2>
+    <p class="lead">Pick one question and write for a few minutes. A few honest words are enough.</p>
+    <ol>
+      <li>What did I learn about myself this week?</li>
+      <li>What helped me feel supported?</li>
+      <li>What drained my energy?</li>
+      <li>What do I need today?</li>
+      <li>What is one kind thing I can do for myself?</li>
+      <li>What would I like to carry into next week?</li>
+    </ol>
+    <a class="btn" href="free-mood-tracker-printable.pdf" download>Print the free pages (PDF)</a>
+    <p class="note">The Daily Check-In and Weekly Reflection have space for your answers.</p>
+  </div>
+</section>
 
 <section>
   <div class="wrap">
